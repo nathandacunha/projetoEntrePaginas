@@ -49,16 +49,16 @@ function Cadastro() {
                     <h2>Cadastro</h2>
 
                     <label htmlFor="nome">Nome:</label>
-                    <InputForms id="campo_nome" name="nome" type="text" value={form.nome} onChange={handleChange} placeholder="Seu nome..." autoComplete="name" />
+                    <InputForms id="campo_nome" name="nome" type="text" value={form.nome} onChange={handleChange} placeholder="Seu nome..." autoComplete="name" required/>
 
                     <label htmlFor="cpf">CPF:</label>
-                    <InputForms id="campo_cpf" name="cpf" type="text" value={form.cpf} onChange={handleChange} placeholder="Seu CPF..." slotProps={{ input: { inputMode: 'numeric' } }} />
+                    <InputForms id="campo_cpf" name="cpf" type="text" value={form.cpf} onChange={handleChange} placeholder="Seu CPF..." slotProps={{ input: { inputMode: 'numeric' } }} required/>
 
                     <label htmlFor="email">E-mail:</label>
-                    <InputForms id="campo_email" name="email" type="email" value={form.email} onChange={handleChange} placeholder="Seu e-mail..." autoComplete="email" />
+                    <InputForms id="campo_email" name="email" type="email" value={form.email} onChange={handleChange} placeholder="Seu e-mail..." autoComplete="email" required/>
 
                     <label htmlFor="senha">Senha:</label>
-                    <InputForms id="campo_senha" name="senha" type="password" value={form.senha} onChange={handleChange} placeholder="Sua senha..." autoComplete="new-password" />
+                    <InputForms id="campo_senha" name="senha" type="password" value={form.senha} onChange={handleChange} placeholder="Sua senha..." autoComplete="new-password" required/>
 
                     <Button variant="contained" type="submit">Cadastrar-se</Button>
                     

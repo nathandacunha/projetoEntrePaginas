@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import Button from '@mui/material/Button';
 import ErrorMessage from '../components/ErrorMessage.jsx';
+import InputForms from '../components/InputForms';
 import "../styles/FormularioLogin.css";
 
 function Login() {
@@ -50,11 +51,10 @@ function Login() {
                     <h2>Login</h2>
 
                     <label htmlFor="campo_cpf">CPF</label>
-                    <input type="text" name="cpf" id="campo_cpf" placeholder="Seu CPF:..." value = {form.cpf} onChange={handleChange} required/>
+                    <InputForms id="campo_cpf" name="cpf" type="text" value={form.cpf} onChange={handleChange} placeholder="Seu CPF..." slotProps={{ input: { inputMode: 'numeric' } }} required/>
 
                     <label htmlFor="campo_senha">Senha</label>
-                    <input type="password" name="senha" id="campo_senha" placeholder="Sua senha:..." value = {form.senha} onChange={handleChange} required/>
-
+                    <InputForms id="campo_senha" name="senha" type="password" value={form.senha} onChange={handleChange} placeholder="Sua senha..." autoComplete="new-password" required/>
                     <ErrorMessage mensagem={erro} />
                     {sucesso && <p>Login realizado com sucesso!</p>}
 
