@@ -67,7 +67,7 @@ function Cadastro() {
 
                     <div className = "container_lado_a_lado">
                         <a href="#">Esqueceu sua senha?</a>
-                        <a href="#">Já possui login?</a>
+                        <a href="/login">Já possui login?</a>
                     </div>
                 </form>
             </div>

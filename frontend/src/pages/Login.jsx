@@ -62,7 +62,7 @@ function Login() {
 
                     <div className="container_lado_a_lado">
                         <a href="#">Esqueceu sua senha?</a>
-                        <a href="#">Não possui uma conta?</a>
+                        <a href="/cadastro">Não possui uma conta?</a>
                     </div>
                 </form>
             </div>
