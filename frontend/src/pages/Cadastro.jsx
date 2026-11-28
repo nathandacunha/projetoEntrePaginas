@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import Button from '@mui/material/Button';
 import AlertMessage from '../components/AlertMessage';
+import InputForms from '../components/InputForms';
 import "../styles/FormularioCadastro.css";
 
 function Cadastro() {
@@ -47,18 +48,17 @@ function Cadastro() {
                 <form className = "formulario_cadastro" onSubmit={handleSubmit} method="post">
                     <h2>Cadastro</h2>
 
-                    <label htmlFor="nome">Nome: </label>
-                    <input type="text" name="nome" id="campo_nome" value = {form.nome} onChange={handleChange} required placeholder="Seu nome:...."/>
+                    <label htmlFor="nome">Nome:</label>
+                    <InputForms id="campo_nome" name="nome" type="text" value={form.nome} onChange={handleChange} placeholder="Seu nome..." autoComplete="name" />
 
-                    <label htmlFor="Email">Email: </label>
-                    <input type="email" name="email" id = "campo_email" value = {form.email} onChange={handleChange} required placeholder="Seu email:...."/>
-                    
-                    <label htmlFor="cpf">CPF: </label>
-                    <input type="text" name="cpf" id="campo_cpf" value = {form.cpf} onChange={handleChange} required placeholder="Seu CPF:...."/>
-                    
-                    <label htmlFor="senha">Senha: </label>
-                    <input type="password" name="senha" id="campo_senha" value = {form.senha} onChange={handleChange} required placeholder="Sua senha:...."/>
+                    <label htmlFor="cpf">CPF:</label>
+                    <InputForms id="campo_cpf" name="cpf" type="text" value={form.cpf} onChange={handleChange} placeholder="Seu CPF..." slotProps={{ input: { inputMode: 'numeric' } }} />
 
+                    <label htmlFor="email">E-mail:</label>
+                    <InputForms id="campo_email" name="email" type="email" value={form.email} onChange={handleChange} placeholder="Seu e-mail..." autoComplete="email" />
+
+                    <label htmlFor="senha">Senha:</label>
+                    <InputForms id="campo_senha" name="senha" type="password" value={form.senha} onChange={handleChange} placeholder="Sua senha..." autoComplete="new-password" />
 
                     <Button variant="contained" type="submit">Cadastrar-se</Button>
                     
@@ -71,7 +71,6 @@ function Cadastro() {
                     </div>
                 </form>
             </div>
-
         </main>
     );
 }
