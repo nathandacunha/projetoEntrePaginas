@@ -1,8 +1,11 @@
+import "../styles/QuemSomos.css";
 function QuemSomos()
 {
     return (
         <main className="App-QuemSomos">
-            <h2>Quem somos?</h2>
+           <div className="containerQuemSomos">
+                <h1>Testando</h1>
+           </div>
         </main>
     );
 }
