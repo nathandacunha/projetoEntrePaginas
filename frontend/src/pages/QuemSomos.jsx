@@ -6,7 +6,21 @@ function QuemSomos()
            <div className="containerQuemSomos">
                 <h1>Quem somos?</h1>
                 <div className="conteudoQuemSomos">
-                    <h1>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil explicabo atque earum, tenetur possimus similique repudiandae dignissimos consectetur! Iste nostrum explicabo accusantium quam quae, unde neque veritatis molestias quisquam suscipit!</h1>
+                    <h1>
+                        A Entre Páginas nasceu de uma ideia simples: todo leitor merece ter a sua biblioteca sempre à mão. Aqui você reúne os livros que já leu, os que está lendo e os que ainda quer descobrir, tudo organizado em um só lugar.
+                    </h1>
+
+                    <h1>
+                        Cada pessoa tem o seu próprio acervo. Você cadastra os seus livros,
+                        atualiza as informações quando quiser e remove o que não faz mais
+                        sentido, com total controle sobre a sua estante digital.
+                    </h1>
+
+                    <h1>
+                        Acreditamos que a leitura é um hábito que se constrói página por
+                        página, e a nossa missão é tornar esse caminho mais simples, organizado
+                        e agradável.
+                    </h1>
                 </div>
            </div>
         </main>
