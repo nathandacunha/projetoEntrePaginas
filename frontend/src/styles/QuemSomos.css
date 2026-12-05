@@ -4,3 +4,10 @@
     box-sizing: border-box;
 }
 
+.containerQuemSomos {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    padding: 1.5rem;
+}
