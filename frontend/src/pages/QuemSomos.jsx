@@ -1,4 +1,27 @@
+import AddCircleOutlined from '@mui/icons-material/AddCircleOutlined';
+import EditOutlined from '@mui/icons-material/EditOutlined';
+import LibraryBooksOutlined from '@mui/icons-material/LibraryBooksOutlined';
 import "../styles/QuemSomos.css";
+
+// array de objects que guarda componentes
+const acoes = [
+    {
+        Icone: AddCircleOutlined,
+        titulo: "Cadastre seus livros",
+        texto: "Adicione cada titulo à sua estante em poucos cliques",
+    },
+    {
+        Icone: EditOutlined,
+        titulo: "Atualize quando quiser",
+        texto: "Corrige informações ou remova o que não faz mais sentido",
+    },
+    {
+        Icone: LibraryBooksOutlined,
+        titulo: "Tudo em um só lugar",
+        texto: "Veja a sua biblioteca completa sempre que precisar",
+    },
+];
+
 function QuemSomos()
 {
     return (
@@ -21,6 +44,18 @@ function QuemSomos()
                         página, e a nossa missão é tornar esse caminho mais simples, organizado
                         e agradável.
                     </h1>
+
+                    <ul className="quemSomos_cartoes">
+                        {acoes.map(({ Icone, titulo, texto}) => {
+                            <li key={titulo} className = "cartao">
+                                <span className="cartao_icone">
+                                    <Icone />
+                                </span>
+                                <h3>{titulo}</h3>
+                                <h4>{texto}</h4>
+                            </li>
+                        })}
+                    </ul>
                 </div>
            </div>
         </main>

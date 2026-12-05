@@ -1,5 +1,3 @@
-import * as React from 'react';
-import { Input as BaseInput } from '@mui/base/Input';
 import { styled } from '@mui/material/styles';
 
 const blue = {
@@ -15,13 +13,12 @@ const grey = {
     900: '#1C2025',
 };
 
-const InputElement = styled('input')(
+const CampoInput = styled('input')(
     ({ theme }) => `
-        /* mobile-first: estilos base valem para o celular */
         width: 100%;
-        min-height: 44px; /* área de toque confortável */
+        min-height: 44px;
         font-family: var(--font-geral, 'Rubik', sans-serif);
-        font-size: 1rem; /* 16px: evita o zoom automático do iOS ao focar */
+        font-size: 1rem;
         font-weight: 400;
         line-height: 1.5;
         padding: 10px 14px;
@@ -46,7 +43,6 @@ const InputElement = styled('input')(
             outline: 0;
         }
 
-        /* telas maiores: campo um pouco mais compacto */
         @media (min-width: 600px) {
             min-height: 40px;
             font-size: 0.95rem;
@@ -55,8 +51,4 @@ const InputElement = styled('input')(
     `,
 );
 
-const InputForms = React.forwardRef(function CampoInput(props, ref) {
-    return <BaseInput slots={{ input: InputElement }} {...props} ref={ref} />;
-});
-
-export default InputForms;
+export default CampoInput;
