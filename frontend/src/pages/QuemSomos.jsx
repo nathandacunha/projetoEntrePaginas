@@ -47,15 +47,17 @@ function QuemSomos()
                         e agradável.
                     </h2>
 
-                    <ul className="quemSomos_cartoes">
-                        {acoes.map(({ Icone, titulo, texto}) => {
-                            <li key={titulo} className = "cartao">
-                                <span className="cartao_icone">
+                    <ul className="quemSomosCartoes">
+                        {acoes.map(({ Icone, titulo, texto }) => {
+                            return (
+                                <li key={titulo} className="cartao">
+                                    <span className="cartao_icone">
                                     <Icone />
-                                </span>
-                                <h3>{titulo}</h3>
-                                <h4>{texto}</h4>
-                            </li>
+                                    </span>
+                                    <h2>{titulo}</h2>
+                                    <p>{texto}</p>
+                                </li>
+                            );
                         })}
                     </ul>
                 </div>
