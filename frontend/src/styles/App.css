@@ -14,6 +14,7 @@
   --color-button: #4169E1;
   --font-geral: "Rubik", sans-serif;
   --color-cartao: #ffff;
+  --color-conteudo-cartao: #555;
 }
 
 #root {
