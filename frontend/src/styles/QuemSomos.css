@@ -1,9 +1,17 @@
 @import url("../styles/App.css");
 
-* {
+/* {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+}/*/
+
+.App-QuemSomos {
+    flex: 1;
+    padding: 1.5rem 1rem;
+    background-color: var(--wallpaper-color);
+
+    font-family: var(--font-geral);
 }
 
 .containerQuemSomos {
