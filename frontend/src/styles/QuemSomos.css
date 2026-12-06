@@ -31,7 +31,13 @@
 }
 
 .quemSomosCabecalho h1 {
-    font-size: 1.75rem;
+    font-size: 1.95rem;
     font-weight: 600;
-    color: #222;
+    color: var(--font-color);;
+}
+
+.quemSomosCabecalho h2 {
+    font-size: 1.45rem;
+    font-weight: 450;
+    color: var(--font-color);
 }
