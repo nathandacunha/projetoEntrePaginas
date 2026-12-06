@@ -1,10 +1,10 @@
 @import url("../styles/App.css");
 
-/* {
+* {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
-}/*/
+}
 
 .App-QuemSomos {
     flex: 1;
@@ -20,10 +20,18 @@
     gap: 1rem;
     
     padding: 1.5rem;
+    max-width: 960px;
+    margin: 0 auto;
 }
 
 .containerQuemSomos h1 {
     font-size: 1.5rem;
     font-family: var(--font-geral);
     font-weight: 400;
+}
+
+.quemSomosCabecalho h1 {
+    font-size: 1.75rem;
+    font-weight: 600;
+    color: #222;
 }
