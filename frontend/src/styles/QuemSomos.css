@@ -83,6 +83,12 @@
     box-shadow: rgba(0, 0, 0, 0.2) 0 8px 16px;
 }
 
+.cartao h2 {
+    font-size: 1.45rem;
+    font-weight: 600;
+    color: var(--font-color);
+}
+
 .cartao_icone {
     display: inline-flex;
     align-items: center;
