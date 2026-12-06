@@ -82,3 +82,16 @@
     transform: translateY(-10px);
     box-shadow: rgba(0, 0, 0, 0.2) 0 8px 16px;
 }
+
+.cartao_icone {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+
+    background-color: rgba(65, 105, 225, 0.12);
+    color: var(--color-button);
+}
