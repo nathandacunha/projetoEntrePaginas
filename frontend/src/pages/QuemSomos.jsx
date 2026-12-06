@@ -52,7 +52,7 @@ function QuemSomos()
                             return (
                                 <li key={titulo} className="cartao">
                                     <span className="cartao_icone">
-                                    <Icone />
+                                     <Icone />
                                     </span>
                                     <h2>{titulo}</h2>
                                     <p>{texto}</p>

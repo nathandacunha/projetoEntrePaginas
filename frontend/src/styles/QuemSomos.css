@@ -30,6 +30,12 @@
     font-weight: 400;
 }
 
+.quemSomosCabecalho {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
 .quemSomosCabecalho h1 {
     font-size: 1.95rem;
     font-weight: 600;
@@ -50,4 +56,29 @@
     color: var(--font-color);
 
     font-weight: 450;
+}
+
+.quemSomosCartoes {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.cartao {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    padding: 1.25rem;
+    background-color: var(--color-cartao);
+    margin-top: 15px;
+
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.12) 0 3px 8px;
+}
+
+.cartao:hover {
+    transform: translateY(-10px);
+    box-shadow: rgba(0, 0, 0, 0.2) 0 8px 16px;
 }
