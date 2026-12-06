@@ -40,4 +40,14 @@
     font-size: 1.45rem;
     font-weight: 450;
     color: var(--font-color);
+
+    line-height: 1.5;
+}
+
+.conteudoQuemSomos h2 {
+    max-width: 960px;
+    line-height: 1.5;
+    color: var(--font-color);
+
+    font-weight: 450;
 }
