@@ -28,7 +28,7 @@ function NavBar() {
                 <Typography
                     variant="h6"
                     component={Link}
-                    to="/home"
+                    to="/QuemSomos"
                     sx={{ flexGrow: 1, color: 'inherit', textDecoration: 'none' }}
                 >
                     Entre Páginas
